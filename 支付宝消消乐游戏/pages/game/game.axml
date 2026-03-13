@@ -1,0 +1,40 @@
+<view class="container">
+  <view class="header">
+    <view class="header-left">
+      <view class="level-info">关卡 {{currentLevel}}</view>
+    </view>
+    <view class="header-center">
+      <view class="timer-display {{timeLeft <= 10 ? 'danger' : ''}}">
+        <text class="timer-label">时间</text>
+        <text class="timer-value">{{timeLeft}}</text>
+      </view>
+    </view>
+    <view class="header-right">
+      <view class="score-info">
+        <view class="current-score">分数: {{score}}</view>
+        <view class="target-info">目标: {{targetScore}}</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="game-board" style="grid-template-columns: repeat({{cols}}, 1fr);">
+    <block a:for="{{gameBoard}}" a:key="{{index}}">
+      <view 
+        class="cell {{item.selected ? 'selected' : ''}} {{item.eliminating ? 'eliminating' : ''}} {{item.falling ? 'falling' : ''}}"
+        data-index="{{index}}"
+        onTap="selectCell"
+      >
+        <image 
+          a:if="{{item.animal}}"
+          src="/images/{{item.animal}}.png"
+          class="animal-image"
+        />
+      </view>
+    </block>
+  </view>
+
+  <view class="button-group">
+    <button class="btn btn-reset" onTap="resetGame">重新开始</button>
+    <button class="btn btn-back" onTap="goBack">返回选择</button>
+  </view>
+</view>

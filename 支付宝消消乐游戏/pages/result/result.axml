@@ -1,0 +1,21 @@
+<view class="container">
+  <view class="title">游戏完成</view>
+  
+  <view class="result-card">
+    <view class="result-icon">🎉</view>
+    <view class="result-text">恭喜你！</view>
+    <view class="score-display">
+      <text class="score-label">最终得分</text>
+      <text class="score-value">{{score}}</text>
+    </view>
+    <view class="status">
+      {{completed ? '已完成所有关卡！' : '继续挑战下一关'}}
+    </view>
+  </view>
+
+  <view class="button-group">
+    <button class="btn btn-primary" onTap="playAgain">再玩一遍</button>
+    <button class="btn btn-success" onTap="nextLevel">下一关</button>
+    <button class="btn btn-back" onTap="goHome">返回首页</button>
+  </view>
+</view>

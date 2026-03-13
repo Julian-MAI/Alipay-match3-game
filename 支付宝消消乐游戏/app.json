@@ -1,0 +1,27 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/game/game",
+    "pages/level/level",
+    "pages/result/result"
+  ],
+  "window": {
+    "defaultTitle": "找动物连连看",
+    "titleBarColor": "#108EE9"
+  },
+  "tabBar": {
+    "textColor": "#CCCCCC",
+    "selectedTextColor": "#108EE9",
+    "backgroundColor": "#FFFFFF",
+    "items": [
+      {
+        "pagePath": "pages/index/index",
+        "name": "首页"
+      },
+      {
+        "pagePath": "pages/game/game",
+        "name": "游戏"
+      }
+    ]
+  }
+}

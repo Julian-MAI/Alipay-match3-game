@@ -1,0 +1,23 @@
+<view class="container">
+  <view class="title">选择关卡</view>
+  
+  <view class="level-list">
+    <view class="level-card simple" onTap="selectLevel" data-level="1">
+      <view class="level-icon">🌱</view>
+      <view class="level-name">关卡 1</view>
+      <view class="level-desc">简单 · 8×8</view>
+      <view class="level-goal">目标：90秒内达到20分</view>
+      <view class="level-status">{{level1Status}}</view>
+    </view>
+    
+    <view class="level-card hard" onTap="selectLevel" data-level="2">
+      <view class="level-icon">🔥</view>
+      <view class="level-name">关卡 2</view>
+      <view class="level-desc">困难 · 8×8</view>
+      <view class="level-goal">目标：90秒内达到100分</view>
+      <view class="level-status">{{level2Status}}</view>
+    </view>
+  </view>
+
+  <button class="btn btn-back" onTap="goBack">返回首页</button>
+</view>

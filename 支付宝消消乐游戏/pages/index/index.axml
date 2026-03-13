@@ -1,0 +1,23 @@
+<view class="container">
+  <view class="title">🐾 找动物连连看</view>
+  
+  <view class="game-info">
+    <view class="info-item">
+      <text class="info-label">最高分</text>
+      <text class="info-value">{{highScore}}</text>
+    </view>
+    <view class="info-item">
+      <text class="info-label">已完成关卡</text>
+      <text class="info-value">{{completedLevels}}/2</text>
+    </view>
+  </view>
+
+  <view class="button-group">
+    <button class="btn btn-primary" onTap="startGame">开始游戏</button>
+    <button class="btn btn-success" onTap="viewRules">游戏规则</button>
+  </view>
+
+  <view class="footer">
+    <text>祝你游戏愉快！</text>
+  </view>
+</view>
